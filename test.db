@@ -1,0 +1,5 @@
+TABLE T
+COLUMNS|id|name
+PKS|0
+ROW|1|a
+ENDTABLE
